@@ -1,0 +1,96 @@
+<testsuite name="registro.Registro de usuarios" tests="5" errors="5" failures="0" skipped="0" time="0.0" timestamp="2026-11-26T16:56:41.663612" hostname="DESKTOP-B9S3KR0"><testcase classname="registro.Registro de usuarios" name="Registro de usuario exitoso" status="error" time="0"><error type="NoneType" message="None">
+<![CDATA[
+Failing step: Given estoy en la pagina de registro ... undefined in 0.000s
+Location: registro.feature:10
+None]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Registro de usuario exitoso
+    Given estoy en la pagina de registro ... undefined in 0.000s
+    When completo el formulario de registro ... undefined in 0.000s
+    And hago clic en el boton de registro OR presiono enter ... undefined in 0.000s
+    Then se muestra un mensaje de registro exitoso ... undefined in 0.000s
+      | Related                         |
+      | el usuario se creo exitosamente |
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="registro.Registro de usuarios" name="Registro de usuario exitoso -- @1.1 " status="error" time="0"><error type="NoneType" message="None">
+<![CDATA[
+Failing step: Given estoy en la pagina de registro ... undefined in 0.000s
+Location: registro.feature:19
+None]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+
+  @Scenario1 @google
+  Scenario Outline: Registro de usuario exitoso -- @1.1 
+    Given estoy en la pagina de registro ... undefined in 0.000s
+    When completo el formulario de registro con "Juan" y "Perez" ... undefined in 0.000s
+    And hago clic en el boton de registro ... undefined in 0.000s
+    Then se muestra un mensaje de registro exitoso ... undefined in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="registro.Registro de usuarios" name="Registro de usuario exitoso -- @1.2 " status="error" time="0"><error type="NoneType" message="None">
+<![CDATA[
+Failing step: Given estoy en la pagina de registro ... undefined in 0.000s
+Location: registro.feature:19
+None]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+
+  @Scenario1 @google
+  Scenario Outline: Registro de usuario exitoso -- @1.2 
+    Given estoy en la pagina de registro ... undefined in 0.000s
+    When completo el formulario de registro con "Maria" y "Lopez" ... undefined in 0.000s
+    And hago clic en el boton de registro ... undefined in 0.000s
+    Then se muestra un mensaje de registro exitoso ... undefined in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="registro.Registro de usuarios" name="Registro de usuario exitoso -- @1.3 " status="error" time="0"><error type="NoneType" message="None">
+<![CDATA[
+Failing step: Given estoy en la pagina de registro ... undefined in 0.000s
+Location: registro.feature:19
+None]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+
+  @Scenario1 @google
+  Scenario Outline: Registro de usuario exitoso -- @1.3 
+    Given estoy en la pagina de registro ... undefined in 0.000s
+    When completo el formulario de registro con "Carlos" y "Sanchez" ... undefined in 0.000s
+    And hago clic en el boton de registro ... undefined in 0.000s
+    Then se muestra un mensaje de registro exitoso ... undefined in 0.000s
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase><testcase classname="registro.Registro de usuarios" name="Registro de usuario fallido" status="error" time="0"><error type="NoneType" message="None">
+<![CDATA[
+Failing step: Given estoy en la pagina de registro ... undefined in 0.000s
+Location: registro.feature:30
+None]]>
+</error><system-out>
+<![CDATA[
+@scenario.begin
+  Scenario: Registro de usuario fallido
+    Given estoy en la pagina de registro ... undefined in 0.000s
+    When completo el formulario de registro ... undefined in 0.000s
+    And hago clic en el boton de registro OR presiono enter ... undefined in 0.000s
+    Then se muestra un mensaje de registro fallido ... undefined in 0.000s
+      | Related                   |
+      | Error:al crear el usuario |
+
+@scenario.end
+--------------------------------------------------------------------------------
+]]>
+</system-out></testcase></testsuite>
